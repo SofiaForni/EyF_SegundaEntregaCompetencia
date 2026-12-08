@@ -1,0 +1,10 @@
+predicciones/
+salida/
+exp/
+datasets/
+*.csv
+*.csv.gz
+*.tgz
+*.zip
+.DS_Store
+.Rhistory
